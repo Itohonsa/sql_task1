@@ -4,4 +4,4 @@ CREATE TABLE IF EXISTS products(
     description TEXT,
     price DECIMAL(10, 2),
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
-)
+);
