@@ -17,6 +17,7 @@
                 <a href="applying.php" class="btn ">Add/Apply</a>
                 <a href="updating.php" class="btn ">Change/Update</a>
                 <a href="#" class="btn">Delete</a>
+                <a href="wipe_out.php" class="btn">Wipe out</a>
             </nav>  
         </main>
     </body>
