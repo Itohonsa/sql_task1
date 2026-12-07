@@ -24,6 +24,7 @@
                 
                 if ($result2){
                     echo '<p>Successfully recreated table</p>';
+                    sleep(2);
                     $_SESSION['recent_op'] = 'Wipeout';
                     header("Location: main.php");
                 }else{
